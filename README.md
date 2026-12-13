@@ -42,11 +42,13 @@ public/          # frontend files (HTML/CSS/JS)
 ## Railway
 
 Project: `collab-webapp` (created on the owner's Railway account).
+Live at: **https://collab-webapp-production.up.railway.app**
 Deploys from the GitHub repo's `main` branch — push to main and it goes live.
 
 ## Setup status
 
+- Repo: **https://github.com/Erden8830/survey-app** (private) ✓
 - GitHub CLI: logged in as **Erden8830** ✓ (2026-12-13)
-- Railway: logged in ✓
-- Friend's GitHub username: **november2o** (to add as a collaborator)
-- Still needed: the app's name/purpose (to name the repo)
+- Railway: logged in, app deployed and live ✓
+- Friend: **november2o** invited as collaborator (write) — they must accept the invite
+- To do: connect the GitHub repo in the Railway dashboard (Deploy → Connect GitHub repo → `Erden8830/survey-app`) so pushes to `main` auto-deploy
