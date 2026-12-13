@@ -1,0 +1,19 @@
+# dependencies
+node_modules/
+
+# env & credentials — never commit
+.env
+.env.*
+*.pem
+.ssh/
+
+# railway
+.railway/
+
+# logs
+*.log
+npm-debug.log*
+
+# OS
+.DS_Store
+Thumbs.db
