@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f5f5ed">
+  <title>Positive Space² · Home</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&family=Patrick+Hand&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="home.css">
+</head>
+<body>
+  <div class="app">
+    <header class="topbar">
+      <a class="brand" href="/home/" aria-label="Positive Space home"><span class="brand-mark" aria-hidden="true">✳</span><span>positive space<sup>2</sup></span></a>
+      <button class="profile-btn" id="profileBtn" aria-label="Open profile menu" aria-expanded="false" aria-controls="profileMenu"><span class="avatar" id="avatar">G</span></button>
+      <div class="profile-menu" id="profileMenu" hidden><div class="pm-head"><span class="avatar avatar-lg" id="avatarLg">G</span><div><div class="pm-name" id="pmName">Guest</div><div class="pm-sub">Browsing privately</div></div><span class="guest-pill">GUEST</span></div><button class="pm-item" id="privacyInfo" type="button"><span class="pm-icon">⌑</span><span><strong>Privacy &amp; location</strong><small>Sample pins only · sharing off</small></span><b>›</b></button><button class="pm-item" id="communityRules" type="button"><span class="pm-icon">♡</span><span><strong>Community guidelines</strong><small>Help keep this a kind space</small></span><b>›</b></button><label class="pm-toggle"><span><strong>Reduce motion</strong><small>Gentler movement</small></span><input id="reduceMotion" type="checkbox" aria-label="Reduce motion"></label><p class="pm-footnote">Your wellbeing check-in stays on this device.</p></div>
+    </header>
+    <main class="views" id="mainContent">
+      <section class="view home-view" id="view-home">
+        <div class="home-intro"><p class="eyebrow">A SPACE TO GROW, TOGETHER</p><h1>Your tree. Your pace.</h1><p class="subline">A small place for your wellbeing and the people who get it.</p></div>
+        <div class="tree-card"><div class="tree-topline"><span class="tree-label">YOUR GROWING TREE</span><span class="local-tag"><span></span> Only on this device</span></div><div class="tree-wrap"><canvas id="tree" role="img" aria-label="Your growing wellbeing tree"></canvas></div><div class="tree-caption"><div><h2 class="tree-stage" id="treeStage">Growing</h2><p class="tree-note">Your check-in shapes this illustration, not a diagnosis.</p></div></div><div class="tree-preview-control"><div class="preview-heading"><label for="treePreviewRange">Preview every tree stage</label><button id="resetTreePreview" type="button">Reset</button></div><input id="treePreviewRange" type="range" min="0" max="100" step="1" value="50" aria-describedby="treePreviewNote"><div class="stage-markers" aria-hidden="true"><span>Seedling</span><span>Sapling</span><span>Growing</span><span>Flourishing</span></div><p id="treePreviewNote">Preview only · your saved result won’t change</p></div></div>
+        <button class="checkin-card" id="checkinBtn" type="button"><span class="checkin-icon" aria-hidden="true">♡</span><span><strong>A moment for yourself</strong><small>Take a gentle, private check-in</small></span><b>→</b></button><article class="home-community-card"><div class="community-card-top"><span>FROM THE COMMUNITY</span><span class="demo-label">SAMPLE</span></div><p>“I reached out to someone I trust. I’m glad I didn’t have to carry it alone.”</p><div class="community-card-actions"><button class="kindness-btn" type="button" data-kindness>♡ <span>Send kindness</span></button><button class="see-community" data-open-tab="people" type="button">See conversations →</button></div></article><button class="support-text-link" data-open-tab="support" type="button">Looking for professional support? <strong>Explore options →</strong></button>
+      </section>
+      <section class="view" id="view-people" hidden>
+        <div class="page-heading"><p class="eyebrow">COMMUNITY, AT YOUR PACE</p><h1>People who understand.</h1><p>Read, react, or share a little of your own story.</p></div>
+        <button class="composer" id="shareThought" type="button"><span class="composer-avatar">G</span><span>What’s on your mind today?</span><b>＋</b></button>
+        <div class="feed-heading"><h2>Community moments</h2><span class="demo-label">SAMPLE POSTS</span></div>
+        <article class="post-card"><div class="post-author"><span class="member-avatar avatar-sage">M</span><span><strong>Member M.</strong><small>Shared with the community · 2h</small></span><button class="more-btn" aria-label="More post options" type="button">···</button></div><p class="post-copy">I finally told someone I trust that I’ve been having a hard week. It felt scary, but I’m glad I didn’t have to carry it alone.</p><div class="post-actions"><button class="kindness-btn" type="button" data-kindness>♡ <span>Send kindness</span></button><span>Example community post</span></div></article>
+        <article class="post-card"><div class="post-author"><span class="member-avatar avatar-lilac">A</span><span><strong>Member A.</strong><small>Shared with the community · 5h</small></span><button class="more-btn" aria-label="More post options" type="button">···</button></div><p class="post-copy">A reminder I needed today: getting support doesn’t mean you’ve failed. It means you’re taking yourself seriously.</p><div class="post-actions"><button class="kindness-btn" type="button" data-kindness>♡ <span>Send kindness</span></button><span>Example community post</span></div></article>
+        <aside class="community-note"><span>◇</span><p><strong>A kinder space, together.</strong><br>Community posts are moderated. Protect your privacy—don’t share your address or identifying details.</p></aside>
+      </section>
+      <section class="view map-view" id="view-globe" hidden>
+        <div class="page-heading"><p class="eyebrow">MONGOLIA &amp; BEYOND</p><h1>We’re here together.</h1><p>Explore the community by broad location—never an exact address.</p></div>
+        <div class="map-summary"><span class="map-pin-icon">⌖</span><strong><span id="userCount">–</span> map pins</strong><span class="badge" id="sampleBadge" hidden>Sample pins</span></div>
+        <div class="globe-frame"><div class="globe" id="globe"><div class="globe-msg" id="globeMsg">Loading community map…</div></div><div class="map-legend"><span class="legend-dot"></span> Approximate area</div></div>
+        <div class="privacy-card"><span>⌑</span><p><strong>Your location stays yours.</strong><br>Pins are approximate. Sharing location is optional and never shows an exact address.</p></div>
+        <div class="map-caption">Map preview · pins may be sample data</div>
+      </section>
+      <section class="view support-view" id="view-support" hidden>
+        <div class="page-heading"><button class="back-link" data-open-tab="home" type="button">← Back home</button><p class="eyebrow">SUPPORT THAT MEETS YOU WHERE YOU ARE</p><h1>Small steps count.</h1><p>Explore trusted information and find a next step that feels right.</p></div>
+        <button class="support-checkin" id="supportCheckin" type="button"><span>✳</span><span><small>2 MIN · PRIVATE</small><strong>A gentle check-in</strong><em>No diagnosis. No pressure.</em></span><b>→</b></button>
+        <h2 class="section-title">Explore support</h2>
+        <button class="resource-card" data-resource="find" type="button"><span class="resource-icon green">⌖</span><span><strong>Find professional help</strong><small>Search by aimag, soum, online access, and cost</small></span><b>→</b></button>
+        <button class="resource-card" data-resource="learn" type="button"><span class="resource-icon gold">✳</span><span><strong>Understand what you’re feeling</strong><small>Clear, reviewed information for young people</small></span><b>→</b></button>
+        <button class="resource-card" data-resource="friend" type="button"><span class="resource-icon lilac">♡</span><span><strong>Support someone you care about</strong><small>Practical ways to listen and help them connect</small></span><b>→</b></button>
+        <aside class="urgent-card"><span>!</span><p><strong>Need urgent support?</strong><br>Verified local options will be listed here.</p><small>Directory preview</small></aside>
+      </section>
+    </main>
+    <nav class="tabbar" aria-label="Main navigation">
+      <button class="tab active" data-tab="home" aria-current="page"><svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21V12M12 14C5 14 4 8 4 5c5 0 8 2 8 7M12 17c7 0 8-5 8-8-5 0-8 2-8 7"/></svg><b>Home</b></button>
+      <button class="tab" data-tab="people"><svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3"/><circle cx="17" cy="9" r="2.4"/><path d="M3.5 19c.4-3 2.2-4.5 5.5-4.5s5.1 1.5 5.5 4.5M14.5 14.8c2.9-.7 5.5.8 6 3.5"/></svg><b>Connect</b></button>
+      <button class="tab" data-tab="globe"><svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s7-7.2 7-13a7 7 0 1 0-14 0c0 5.8 7 13 7 13Z"/><circle cx="12" cy="9" r="2.3"/><path d="M5.5 17.5h3M15.5 17.5h3"/></svg><b>Map</b></button>
+    </nav>
+  </div>
+  <dialog id="checkinDialog" class="checkin-dialog"><form method="dialog"><button class="dialog-close" aria-label="Close">×</button><p class="eyebrow">A MOMENT FOR YOU</p><h2>How are things feeling today?</h2><p>There’s no right answer. This check-in stays on your device.</p><div class="mood-options"><button class="mood-option" type="button">A lot to hold</button><button class="mood-option" type="button">Some ups and downs</button><button class=
+"mood-option" type="button">Doing okay</button><button class="mood-option" type="button">I’m not sure</button></div><p class="dialog-note" id="checkinResponse" aria-live="polite">This is a reflection, not a diagnosis.</p></form></dialog>
+  <dialog id="infoDialog" class="info-dialog"><form method="dialog"><button class="dialog-close" aria-label="Close">×</button><p class="eyebrow">POSITIVE SPACE²</p><h2 id="infoTitle"></h2><p id="infoCopy"></p><button class="info-done" type="submit">Got it</button></form></dialog>
+  <script src="tree.js"></script>
+  <script src="home.js"></script>
+</body>
+</html>
